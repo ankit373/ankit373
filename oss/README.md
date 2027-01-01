@@ -1,11 +1,14 @@
 # Open-source contributions
 
-Refreshed daily by `.github/workflows/oss-tracker.yml`, last run 2026-12-31 00:22 UTC. The data is in [tracker.csv](tracker.csv); this page is generated from it. Only the `notes` column of the CSV is edited by hand.
+Refreshed daily by `.github/workflows/oss-tracker.yml`, last run 2027-01-01 00:05 UTC. The data is in [tracker.csv](tracker.csv); this page is generated from it. Only the `notes` column of the CSV is edited by hand.
 
 **77 merged, 44 open, 22 closed without merging**, across 29 projects. Pull requests to repositories I own or that belong to my employers are not listed.
 
 ## Changed in the last 7 days
 
+- 2027-01-01 [vllm-project/semantic-router#9698](https://github.com/vllm-project/semantic-router/pull/9698) [Bug] k8s: let a new router replica serve the last active generation: review decision: review_required → none
+- 2027-01-01 [vllm-project/semantic-router#4299](https://github.com/vllm-project/semantic-router/pull/4299) [Feature] Add extraContainers to the semantic-router Helm chart: state: closed → open; waiting on: done → reviewer follow-up
+- 2027-01-01 [vllm-project/semantic-router#2767](https://github.com/vllm-project/semantic-router/pull/2767) [Config] Gate canonical input on a supported version: state: open → closed; waiting on: re-review (fix pushed) → done
 - 2026-12-31 [gravitational/teleport#69818](https://github.com/gravitational/teleport/pull/69818) Web: Load every role in the user roles dropdown: waiting on: CI fix → first review
 - 2026-12-31 [gravitational/teleport#69817](https://github.com/gravitational/teleport/pull/69817) Web: Do not repeat a label filter that is already applied: waiting on: CI fix → reviewer follow-up
 - 2026-12-31 [open-thought/reasoning-gym#590](https://github.com/open-thought/reasoning-gym/pull/590) Keep bf difficulty 3 programs inside 8-bit cells: waiting on: reviewer follow-up → merge (approved); review decision: review_required → approved
@@ -23,50 +26,50 @@ Refreshed daily by `.github/workflows/oss-tracker.yml`, last run 2026-12-31 00:2
 
 | PR | Waiting on | Blockers | CI | Days since a reply | Notes |
 |---|---|---|---|---|---|
-| [BerriAI/litellm#62406](https://github.com/BerriAI/litellm/pull/62406) fix(budgets): keep the pod's spend counters in memory when redis fails | reviewer follow-up |  | pass | 1 |  |
-| [EleutherAI/lm-evaluation-harness#4584](https://github.com/EleutherAI/lm-evaluation-harness/pull/4584) make trust_remote_code=false block task-level remote code | reviewer follow-up |  | pass | 49 |  |
-| [NVIDIA-NeMo/Gym#5923](https://github.com/NVIDIA-NeMo/Gym/pull/5923) fix(judge): read the last verdict label in text_to_sql, labbench2_vlm and math_with_autograder | first review |  | pass | 50 |  |
-| [NVIDIA-NeMo/Gym#5919](https://github.com/NVIDIA-NeMo/Gym/pull/5919) fix(math_with_judge): verify only the final boxed answer | first review |  | pass | 50 |  |
-| [actions/actions-runner-controller#4594](https://github.com/actions/actions-runner-controller/pull/4594) fix: ignore duplicate workflow_job completed events for a job already scaled down | first review | CI not run or pending | none | 147 | Brought up to date with master and tested locally. CI needs a maintainer's approval to run. |
-| [actions/actions-runner-controller#4593](https://github.com/actions/actions-runner-controller/pull/4593) fix: don't double-count webhook capacity reservations in PercentageRunnersBusy | first review | CI not run or pending | none | 148 | Brought up to date with master and tested locally. CI needs a maintainer's approval to run. |
-| [element-hq/dendrite#3715](https://github.com/element-hq/dendrite/pull/3715) fix(docker): pass the TLS flags the compose file's own README requires | reviewer follow-up | behind base | pass | 103 |  |
-| [grafana/faro-web-sdk#2421](https://github.com/grafana/faro-web-sdk/pull/2421) feat(replay): pause recording while the tab is hidden | reviewer follow-up |  | pass | 1 |  |
-| [grafana/grafana#137669](https://github.com/grafana/grafana/pull/137669) Auth: Let signed-out probes reach /livez and /readyz | reviewer follow-up | CI not run or pending | pending | 16 |  |
-| [grafana/loki#26414](https://github.com/grafana/loki/pull/26414) fix: Match non-ASCII case pairs in case-insensitive contains filters | first review |  | pass | 49 |  |
-| [grafana/loki#26383](https://github.com/grafana/loki/pull/26383) fix(querier): Log cancelled queries at debug instead of error | first review |  | pass | 50 |  |
-| [grafana/loki#24781](https://github.com/grafana/loki/pull/24781) fix: Apply the configured log level to AWS SDK log output | reviewer follow-up |  | pass | 50 |  |
-| [grafana/loki#24421](https://github.com/grafana/loki/pull/24421) fix: Anchor label filter regexes to the whole label value | reviewer follow-up |  | pass | 6 |  |
-| [grafana/loki#23784](https://github.com/grafana/loki/pull/23784) fix: Give each tenant its own request in multi-tenant queries | first review |  | pass | 146 |  |
-| [grafana/mcp-grafana#2005](https://github.com/grafana/mcp-grafana/pull/2005) fix(alerting): list contact points the provisioning API skips and limit by contact point | first review |  | pass | 8 |  |
-| [grafana/mcp-grafana#1985](https://github.com/grafana/mcp-grafana/pull/1985) fix(oncall): report on-call users whose lookup failed | first review |  | pass | 11 |  |
-| [grafana/mcp-grafana#1984](https://github.com/grafana/mcp-grafana/pull/1984) fix(prometheus): accept histogram names with the _bucket suffix | first review |  | pass | 11 |  |
-| [grafana/mcp-grafana#1978](https://github.com/grafana/mcp-grafana/pull/1978) docs: list query_datasource under --disable-query and fix the grafana_api_request note | first review |  | pass | 11 |  |
-| [grafana/pyroscope#6240](https://github.com/grafana/pyroscope/pull/6240) fix(profilecli): keep span and trace ids in replay dumps | first review |  | pass | 15 |  |
-| [grafana/pyroscope#6092](https://github.com/grafana/pyroscope/pull/6092) feat(vcs): add .NET source finder | reviewer follow-up |  | pass | 20 |  |
-| [grafana/pyroscope#6077](https://github.com/grafana/pyroscope/pull/6077) feat(helm): validate architecture.storage values | first review |  | pass | 50 |  |
-| [grafana/pyroscope#6076](https://github.com/grafana/pyroscope/pull/6076) fix(vcs): resolve Kotlin files from Java mappings | first review |  | pass | 50 |  |
+| [BerriAI/litellm#62406](https://github.com/BerriAI/litellm/pull/62406) fix(budgets): keep the pod's spend counters in memory when redis fails | reviewer follow-up |  | pass | 2 |  |
+| [EleutherAI/lm-evaluation-harness#4584](https://github.com/EleutherAI/lm-evaluation-harness/pull/4584) make trust_remote_code=false block task-level remote code | reviewer follow-up |  | pass | 50 |  |
+| [NVIDIA-NeMo/Gym#5923](https://github.com/NVIDIA-NeMo/Gym/pull/5923) fix(judge): read the last verdict label in text_to_sql, labbench2_vlm and math_with_autograder | first review |  | pass | 51 |  |
+| [NVIDIA-NeMo/Gym#5919](https://github.com/NVIDIA-NeMo/Gym/pull/5919) fix(math_with_judge): verify only the final boxed answer | first review |  | pass | 51 |  |
+| [actions/actions-runner-controller#4594](https://github.com/actions/actions-runner-controller/pull/4594) fix: ignore duplicate workflow_job completed events for a job already scaled down | first review | CI not run or pending | none | 148 | Brought up to date with master and tested locally. CI needs a maintainer's approval to run. |
+| [actions/actions-runner-controller#4593](https://github.com/actions/actions-runner-controller/pull/4593) fix: don't double-count webhook capacity reservations in PercentageRunnersBusy | first review | CI not run or pending | none | 149 | Brought up to date with master and tested locally. CI needs a maintainer's approval to run. |
+| [element-hq/dendrite#3715](https://github.com/element-hq/dendrite/pull/3715) fix(docker): pass the TLS flags the compose file's own README requires | reviewer follow-up | behind base | pass | 104 |  |
+| [grafana/faro-web-sdk#2421](https://github.com/grafana/faro-web-sdk/pull/2421) feat(replay): pause recording while the tab is hidden | reviewer follow-up |  | pass | 2 |  |
+| [grafana/grafana#137669](https://github.com/grafana/grafana/pull/137669) Auth: Let signed-out probes reach /livez and /readyz | reviewer follow-up | CI not run or pending | pending | 17 |  |
+| [grafana/loki#26414](https://github.com/grafana/loki/pull/26414) fix: Match non-ASCII case pairs in case-insensitive contains filters | first review |  | pass | 50 |  |
+| [grafana/loki#26383](https://github.com/grafana/loki/pull/26383) fix(querier): Log cancelled queries at debug instead of error | first review |  | pass | 51 |  |
+| [grafana/loki#24781](https://github.com/grafana/loki/pull/24781) fix: Apply the configured log level to AWS SDK log output | reviewer follow-up |  | pass | 51 |  |
+| [grafana/loki#24421](https://github.com/grafana/loki/pull/24421) fix: Anchor label filter regexes to the whole label value | reviewer follow-up |  | pass | 7 |  |
+| [grafana/loki#23784](https://github.com/grafana/loki/pull/23784) fix: Give each tenant its own request in multi-tenant queries | first review |  | pass | 147 |  |
+| [grafana/mcp-grafana#2005](https://github.com/grafana/mcp-grafana/pull/2005) fix(alerting): list contact points the provisioning API skips and limit by contact point | first review |  | pass | 9 |  |
+| [grafana/mcp-grafana#1985](https://github.com/grafana/mcp-grafana/pull/1985) fix(oncall): report on-call users whose lookup failed | first review |  | pass | 12 |  |
+| [grafana/mcp-grafana#1984](https://github.com/grafana/mcp-grafana/pull/1984) fix(prometheus): accept histogram names with the _bucket suffix | first review |  | pass | 12 |  |
+| [grafana/mcp-grafana#1978](https://github.com/grafana/mcp-grafana/pull/1978) docs: list query_datasource under --disable-query and fix the grafana_api_request note | first review |  | pass | 12 |  |
+| [grafana/pyroscope#6240](https://github.com/grafana/pyroscope/pull/6240) fix(profilecli): keep span and trace ids in replay dumps | first review |  | pass | 16 |  |
+| [grafana/pyroscope#6092](https://github.com/grafana/pyroscope/pull/6092) feat(vcs): add .NET source finder | reviewer follow-up |  | pass | 21 |  |
+| [grafana/pyroscope#6077](https://github.com/grafana/pyroscope/pull/6077) feat(helm): validate architecture.storage values | first review |  | pass | 51 |  |
+| [grafana/pyroscope#6076](https://github.com/grafana/pyroscope/pull/6076) fix(vcs): resolve Kotlin files from Java mappings | first review |  | pass | 51 |  |
 | [grafana/pyroscope-dotnet#500](https://github.com/grafana/pyroscope-dotnet/pull/500) feat(profiler): send pdb source file and start line in pprof | reviewer follow-up |  | pass | 0 |  |
-| [grafana/pyroscope-rs#635](https://github.com/grafana/pyroscope-rs/pull/635) fix(timer): wake the timer thread when listeners are dropped | first review | conflicts | pass | 30 |  |
-| [grafana/scenes#1722](https://github.com/grafana/scenes/pull/1722) VizPanel: Keep field values shared through a results stream during cleanup | merge (approved) | CI failing | fail | 20 |  |
-| [gravitational/teleport#69818](https://github.com/gravitational/teleport/pull/69818) Web: Load every role in the user roles dropdown | first review |  | pass | 90 |  |
-| [gravitational/teleport#69817](https://github.com/gravitational/teleport/pull/69817) Web: Do not repeat a label filter that is already applied | reviewer follow-up | CI not run or pending | none | 90 |  |
-| [helm/helm#32721](https://github.com/helm/helm/pull/32721) fix(list): honor AllNamespaces in action.List without mutating the config | first review |  | pass | 87 |  |
-| [helm/helm#32720](https://github.com/helm/helm/pull/32720) fix(schema): resolve relative $ref in values.schema.json from the chart's files | first review |  | pass | 87 |  |
-| [helm/helm#32719](https://github.com/helm/helm/pull/32719) fix(plugin): stop the git fsmonitor daemon before copying a cloned plugin | first review |  | pass | 87 |  |
-| [helm/helm-www#2272](https://github.com/helm/helm-www/pull/2272) docs(topics): describe relative $ref in values.schema.json | first review |  | pass | 87 |  |
-| [kubernetes-sigs/karpenter#3308](https://github.com/kubernetes-sigs/karpenter/pull/3308) fix: attribute failed disruption validations to a NodePool and policy | first review | CI not run or pending | pending | 113 |  |
-| [kubernetes/autoscaler#10269](https://github.com/kubernetes/autoscaler/pull/10269) fix: guard optional AcceleratorCount when building the AWS template node | reviewer follow-up |  | pass | 83 |  |
-| [ollama/ollama#17548](https://github.com/ollama/ollama/pull/17548) server: return the upstream status from /api/embeddings | first review | CI not run or pending | none | 148 |  |
-| [ollama/ollama#17542](https://github.com/ollama/ollama/pull/17542) llm: warn when a model is loaded entirely on CPU | reviewer follow-up | CI not run or pending | none | 149 |  |
-| [open-thought/reasoning-gym#590](https://github.com/open-thought/reasoning-gym/pull/590) Keep bf difficulty 3 programs inside 8-bit cells | merge (approved) | CI not run or pending | none | 0 |  |
-| [open-thought/reasoning-gym#588](https://github.com/open-thought/reasoning-gym/pull/588) Fix game_of_life density config and trivial-answer reward | first review | CI not run or pending | none | 50 |  |
-| [vllm-project/aibrix#4101](https://github.com/vllm-project/aibrix/pull/4101) [Bug] Remove the unused crd and certmanager chart values | author (draft) |  | pass | 1 |  |
-| [vllm-project/semantic-router#10703](https://github.com/vllm-project/semantic-router/pull/10703) [Bug] Helm: label Router metrics job="semantic-router" in the bundled Prometheus | reviewer follow-up | CI not run or pending | pending | 0 |  |
-| [vllm-project/semantic-router#9750](https://github.com/vllm-project/semantic-router/pull/9750) [Bug] Helm: document the CRD step for chart upgrades | re-approval (guan404ming, TwilightTechie dismissed) | CI not run or pending | pending | 7 |  |
-| [vllm-project/semantic-router#9698](https://github.com/vllm-project/semantic-router/pull/9698) [Bug] k8s: let a new router replica serve the last active generation | reviewer follow-up | CI not run or pending | pending | 8 |  |
-| [vllm-project/semantic-router#9401](https://github.com/vllm-project/semantic-router/pull/9401) [Bug] Helm: provision the Router dashboard in the bundled Grafana | reviewer follow-up |  | pass | 10 |  |
-| [vllm-project/semantic-router#4323](https://github.com/vllm-project/semantic-router/pull/4323) [Bug] Derive Anthropic content extension checks from the direction-aware variant allow-list | re-review (fix pushed) | CI not run or pending | pending | 50 | Related to #4319. Handling of toolset_name on responses is being discussed in review. |
-| [vllm-project/semantic-router#2767](https://github.com/vllm-project/semantic-router/pull/2767) [Config] Gate canonical input on a supported version | re-review (fix pushed) | CI not run or pending | pending | 17 |  |
+| [grafana/pyroscope-rs#635](https://github.com/grafana/pyroscope-rs/pull/635) fix(timer): wake the timer thread when listeners are dropped | first review |  | pass | 31 |  |
+| [grafana/scenes#1722](https://github.com/grafana/scenes/pull/1722) VizPanel: Keep field values shared through a results stream during cleanup | merge (approved) | CI failing | fail | 21 |  |
+| [gravitational/teleport#69818](https://github.com/gravitational/teleport/pull/69818) Web: Load every role in the user roles dropdown | first review | CI not run or pending | none | 91 |  |
+| [gravitational/teleport#69817](https://github.com/gravitational/teleport/pull/69817) Web: Do not repeat a label filter that is already applied | reviewer follow-up | CI not run or pending | none | 91 |  |
+| [helm/helm#32721](https://github.com/helm/helm/pull/32721) fix(list): honor AllNamespaces in action.List without mutating the config | first review |  | pass | 88 |  |
+| [helm/helm#32720](https://github.com/helm/helm/pull/32720) fix(schema): resolve relative $ref in values.schema.json from the chart's files | first review |  | pass | 88 |  |
+| [helm/helm#32719](https://github.com/helm/helm/pull/32719) fix(plugin): stop the git fsmonitor daemon before copying a cloned plugin | first review |  | pass | 88 |  |
+| [helm/helm-www#2272](https://github.com/helm/helm-www/pull/2272) docs(topics): describe relative $ref in values.schema.json | first review |  | pass | 88 |  |
+| [kubernetes-sigs/karpenter#3308](https://github.com/kubernetes-sigs/karpenter/pull/3308) fix: attribute failed disruption validations to a NodePool and policy | first review | CI not run or pending | pending | 114 |  |
+| [kubernetes/autoscaler#10269](https://github.com/kubernetes/autoscaler/pull/10269) fix: guard optional AcceleratorCount when building the AWS template node | reviewer follow-up |  | pass | 84 |  |
+| [ollama/ollama#17548](https://github.com/ollama/ollama/pull/17548) server: return the upstream status from /api/embeddings | first review | CI not run or pending | none | 149 |  |
+| [ollama/ollama#17542](https://github.com/ollama/ollama/pull/17542) llm: warn when a model is loaded entirely on CPU | reviewer follow-up | CI not run or pending | none | 150 |  |
+| [open-thought/reasoning-gym#590](https://github.com/open-thought/reasoning-gym/pull/590) Keep bf difficulty 3 programs inside 8-bit cells | merge (approved) | CI not run or pending | none | 1 |  |
+| [open-thought/reasoning-gym#588](https://github.com/open-thought/reasoning-gym/pull/588) Fix game_of_life density config and trivial-answer reward | first review | CI not run or pending | none | 51 |  |
+| [vllm-project/aibrix#4101](https://github.com/vllm-project/aibrix/pull/4101) [Bug] Remove the unused crd and certmanager chart values | author (draft) |  | pass | 2 |  |
+| [vllm-project/semantic-router#10703](https://github.com/vllm-project/semantic-router/pull/10703) [Bug] Helm: label Router metrics job="semantic-router" in the bundled Prometheus | reviewer follow-up | CI not run or pending | pending | 1 |  |
+| [vllm-project/semantic-router#9750](https://github.com/vllm-project/semantic-router/pull/9750) [Bug] Helm: document the CRD step for chart upgrades | re-approval (guan404ming, TwilightTechie dismissed) | CI not run or pending | pending | 8 |  |
+| [vllm-project/semantic-router#9698](https://github.com/vllm-project/semantic-router/pull/9698) [Bug] k8s: let a new router replica serve the last active generation | reviewer follow-up | CI not run or pending | pending | 0 |  |
+| [vllm-project/semantic-router#9401](https://github.com/vllm-project/semantic-router/pull/9401) [Bug] Helm: provision the Router dashboard in the bundled Grafana | reviewer follow-up |  | pass | 11 |  |
+| [vllm-project/semantic-router#4323](https://github.com/vllm-project/semantic-router/pull/4323) [Bug] Derive Anthropic content extension checks from the direction-aware variant allow-list | re-review (fix pushed) | CI not run or pending | pending | 51 | Related to #4319. Handling of toolset_name on responses is being discussed in review. |
+| [vllm-project/semantic-router#4299](https://github.com/vllm-project/semantic-router/pull/4299) [Feature] Add extraContainers to the semantic-router Helm chart | reviewer follow-up | CI not run or pending | pending | 20 | Blocked until the linked issue #3794 is accepted. |
 
 ## Merged (77)
 
@@ -171,8 +174,8 @@ Refreshed daily by `.github/workflows/oss-tracker.yml`, last run 2026-12-31 00:2
 | [vllm-project/semantic-router#4452](https://github.com/vllm-project/semantic-router/pull/4452) [Feature] Evaluate selectors on the held-out split against baselines and the oracle |  |
 | [vllm-project/semantic-router#4351](https://github.com/vllm-project/semantic-router/pull/4351) [Feature] Load KMeans v2 artifacts natively and pick the best eligible candidate | Slice 2 of 3 for #3665 (native loader). Draft, stacked on #4349. |
 | [vllm-project/semantic-router#4349](https://github.com/vllm-project/semantic-router/pull/4349) [Feature] Fit KMeans selectors on unique queries with a v2 artifact contract | Slice 1 of 3 for #3665 (Python trainer). Stacked on #4022. |
-| [vllm-project/semantic-router#4299](https://github.com/vllm-project/semantic-router/pull/4299) [Feature] Add extraContainers to the semantic-router Helm chart | Blocked until the linked issue #3794 is accepted. |
 | [vllm-project/semantic-router#3847](https://github.com/vllm-project/semantic-router/pull/3847) [Bug] Run static global validators on Kubernetes startup, not just after CRD merge |  |
 | [vllm-project/semantic-router#3814](https://github.com/vllm-project/semantic-router/pull/3814) [Bug] Let the config write API patch the ConfigMap directly on Kubernetes | Absorbed by a maintainer's PR (#4125). |
 | [vllm-project/semantic-router#3632](https://github.com/vllm-project/semantic-router/pull/3632) [Bug] Update the catalog inventory assertion to the 20 added evaluations |  |
 | [vllm-project/semantic-router#3617](https://github.com/vllm-project/semantic-router/pull/3617) [Security] Block SSRF in dashboard outbound fetches with one shared policy | Absorbed by a maintainer's PR (#4125). |
+| [vllm-project/semantic-router#2767](https://github.com/vllm-project/semantic-router/pull/2767) [Config] Gate canonical input on a supported version |  |
